@@ -1,0 +1,120 @@
+✧ cyber's links ✧  —  edit this file to change the page. no code needed.
+
+how it works:
+  · a line in [brackets] starts a section
+  · every link is one line, parts split with |
+  · the last part can be a note: coming soon · link needed · new
+      (coming soon / link needed show as a small grey note, new adds a "new ✧" charm)
+  · links with no address yet: put #
+  · icons are Tabler icon names (tabler.io/icons), e.g. brand-github, gift, music
+  · lines starting with // are ignored, so you can leave yourself notes
+
+
+[profile]
+name: cyber
+tagline: ♡ soft things, strange things, pretty things ♡
+photo:
+// photo: put your picture in this folder as photo.jpg and write  photo: photo.jpg
+letter: dear you,\nthank you for stopping by my little corner. take a ribbon on your way out ♡\n— cy
+
+
+[gold tiles]
+// title | tap-to line | link | note
+my portfolio | tap to see my 3D art, digital art, graphic design & dev work | # | coming soon
+cyberstudios wiki | tap to see everything i make, all in one place | https://cyberthreed.github.io/CyberStudios/
+github | tap to see my code & open-source projects | https://github.com/cyberthreed
+
+
+[find me here]
+// title | link | note      (link "popup: blog" opens the pop-up called blog)
+elsewhere | https://elsewhereos.online
+my shop / commissions | # | coming soon
+discord server | https://cyberspacelink.carrd.co
+newest blog post | popup: blog
+my wishlist | # | link needed
+
+
+[icons]
+// name | icon | link
+github | brand-github | https://github.com/cyberthreed
+instagram | brand-instagram | popup: instagram
+twitter | brand-twitter | https://x.com/cyberthreed
+pinterest | brand-pinterest | https://www.pinterest.com/cyberthreed/
+tumblr | brand-tumblr | https://cyberthreed.tumblr.com
+spotify | brand-spotify | https://open.spotify.com/user/31g734haewmvtphskz3i7pgfadli
+tiktok | brand-tiktok | https://www.tiktok.com/@cyberthreed
+substack | mail-heart | https://cyberscrypt.substack.com/
+patreon | brand-patreon | https://www.patreon.com/cyberthreed
+reddit | brand-reddit | https://www.reddit.com/user/andromedanstarseed/
+youtube | brand-youtube | https://www.youtube.com/cyberthreed
+
+
+[popup blog]
+// first line: the pop-up's title | its little line
+which blog? | pick your flavor ♡
+// then: name | icon | link | small note on the right
+tumblr | brand-tumblr | https://cyberthreed.tumblr.com | everything blog
+dev community | code | https://dev.to/cyberthreed | tech blog
+medium | brand-medium | https://medium.com/@cyberthreed | tech blog
+
+
+[popup instagram]
+instagram | which one? ♡
+@total.brainrot | brand-instagram | https://www.instagram.com/total.brainrot/ | main personal
+@else.whereos | brand-instagram | https://www.instagram.com/else.whereos/ | elsewhere
+@cyberthreed | brand-instagram | https://www.instagram.com/cyberthreed/ | art & graphic design
+@cyber.studios.dev | brand-instagram | https://www.instagram.com/cyber.studios.dev/ | cyberstudios
+@encryptedflesh | brand-instagram | https://www.instagram.com/encryptedflesh/ | spam
+@mourning.milk | brand-instagram | https://www.instagram.com/mourning.milk/ | writing
+
+
+// ---- the drawers at the bottom: [drawer NAME], then name | icon | link | note ----
+
+[drawer my projects]
+elsewhere os | butterfly | https://elsewhereos.online | new
+brb.exe | message-circle | https://elsewhereos.online/brb
+byte.exe | cat | https://cyberthreed.github.io/CyberStudios/byte/
+cyberstudios wiki | book | https://cyberthreed.github.io/CyberStudios/
+nexus mods | puzzle | https://www.nexusmods.com/profile/cyberthreed
+curseforge | flame | https://www.curseforge.com/members/cyberthreed
+inzoi canvas | palette | https://canvas.playinzoi.com/en-US/profile/acc-rZguyZBJEhDt9VFQJbO3cX?Tab=myUploaded
+
+[drawer all my socials]
+instagram · @total.brainrot | brand-instagram | https://www.instagram.com/total.brainrot/
+instagram · @else.whereos | brand-instagram | https://www.instagram.com/else.whereos/
+instagram · @cyberthreed | brand-instagram | https://www.instagram.com/cyberthreed/
+instagram · @cyber.studios.dev | brand-instagram | https://www.instagram.com/cyber.studios.dev/
+instagram · @encryptedflesh | brand-instagram | https://www.instagram.com/encryptedflesh/
+instagram · @mourning.milk | brand-instagram | https://www.instagram.com/mourning.milk/
+twitter | brand-twitter | https://x.com/cyberthreed
+pinterest | brand-pinterest | https://www.pinterest.com/cyberthreed/
+tumblr | brand-tumblr | https://cyberthreed.tumblr.com
+tiktok | brand-tiktok | https://www.tiktok.com/@cyberthreed
+reddit | brand-reddit | https://www.reddit.com/user/andromedanstarseed/
+youtube | brand-youtube | https://www.youtube.com/cyberthreed
+
+[drawer support me]
+patreon | brand-patreon | https://www.patreon.com/cyberthreed
+ko-fi | coffee | https://ko-fi.com/cyberthreed
+my shop / commissions | shopping-bag | # | coming soon
+gumroad | shopping-cart | # | link needed
+cash app | currency-dollar | # | link needed
+venmo | brand-venmo | # | link needed
+revolut | credit-card | # | link needed
+my wishlist | gift | # | link needed
+
+[drawer music & playlists]
+spotify | brand-spotify | https://open.spotify.com/user/31g734haewmvtphskz3i7pgfadli
+playlists | music | # | coming soon
+
+[drawer writing & blogs]
+tumblr · everything blog | brand-tumblr | https://cyberthreed.tumblr.com
+substack | mail-heart | https://cyberscrypt.substack.com/
+medium · tech blog | brand-medium | https://medium.com/@cyberthreed
+dev community · tech blog | code | https://dev.to/cyberthreed
+
+[drawer gaming & tech]
+github | brand-github | https://github.com/cyberthreed
+codepen | brand-codepen | https://codepen.io/cyberthreed
+steam | brand-steam | https://steamcommunity.com/id/cyberthreed/
+discord server | brand-discord | https://cyberspacelink.carrd.co

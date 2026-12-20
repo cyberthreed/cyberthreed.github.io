@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cyber ♡</title>
+<meta name="description" content="soft things, strange things, pretty things ♡ all of cyber's links in one place">
+<meta property="og:title" content="cyber ♡">
+<meta property="og:description" content="soft things, strange things, pretty things ♡">
+<meta name="theme-color" content="#F6F1EA">
+<link rel="icon" href="bow.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-rib="white" data-btn="lace">
+<a class="skip" href="#links">skip to links</a>
+<canvas id="float" aria-hidden="true"></canvas>
+<div id="pop" role="dialog" aria-modal="true" aria-labelledby="popt"><div class="popcard"><button class="x" aria-label="Close">✕</button><h3 id="popt"></h3><p id="popp"></p><div id="popl"></div></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="var(--rib)"/><stop offset="1" stop-color="#EDE6DE"/></linearGradient>
+  <symbol id="bow" viewBox="0 0 64 40"><path d="M32 18 C20 2 2 4 4 18 C6 30 22 28 32 20 Z" fill="url(#satin)" stroke="var(--rib-deep)" stroke-width="1.6"/><path d="M32 18 C44 2 62 4 60 18 C58 30 42 28 32 20 Z" fill="url(#satin)" stroke="var(--rib-deep)" stroke-width="1.6"/><path d="M29 20 L20 38 L26 36 L30 40 Z M35 20 L44 38 L38 36 L34 40 Z" fill="url(#satin)" stroke="var(--rib-deep)" stroke-width="1.4"/><ellipse cx="32" cy="19" rx="5" ry="6" fill="#fff" stroke="var(--rib-deep)" stroke-width="1.4"/><circle cx="32" cy="19" r="2" fill="#E9E1D6"/></symbol>
+</defs></svg>
+
+<main class="wrap">
+  <div class="card">
+    <svg class="topbow" viewBox="0 0 64 40" aria-hidden="true"><use href="#bow"/></svg>
+    <div class="cameo" id="cameo" title="boop">
+      <div class="pearls"></div>
+      <div class="frame"><div class="photo" id="photo"></div></div>
+    </div>
+    <h1 id="name">cyber</h1>
+    <p class="sub" id="tagline"></p>
+    <div class="folios" id="tiles"></div>
+
+    <div class="ribbons" aria-label="Ribbon color">
+      <button data-c="white" class="on" title="pure white" aria-label="pure white ribbons"><svg viewBox="0 0 64 40" style="--rib:#FFFFFF;--rib-deep:#CFC6BC"><use href="#bow"/></svg></button>
+      <button data-c="blue" title="a whisper of blue" aria-label="a whisper of blue"><svg viewBox="0 0 64 40" style="--rib:#EEF4FB;--rib-deep:#B9CCE0"><use href="#bow"/></svg></button>
+      <button data-c="lilac" title="a whisper of lilac" aria-label="a whisper of lilac"><svg viewBox="0 0 64 40" style="--rib:#F3EEFB;--rib-deep:#C9BEDF"><use href="#bow"/></svg></button>
+    </div>
+
+    <div class="lab">find me here ♡</div>
+    <nav class="links" id="links" aria-label="Main links"><p class="loading">tying the ribbons…</p></nav>
+    <div class="pearlrow" id="pearls"></div>
+    <div class="search"><i class="ti ti-search" aria-hidden="true"></i><input id="q" placeholder="looking for something?" aria-label="Search links" autocomplete="off"></div>
+    <div class="drawers" id="drawers"></div>
+    <p class="none" id="none">nothing by that name… try another word ♡</p>
+
+    <div class="letter" id="letter" role="button" tabindex="0" aria-label="Open the letter">
+      <div class="env"></div><div class="note" id="note"></div>
+      <div class="pocket"></div><div class="flap"></div><div class="seal">♡</div>
+    </div>
+    <div class="hint" id="lhint">a letter for you… tap to open</div>
+
+    <button class="mbox" id="mbox"><span class="key">✧</span> wind the music box <span class="ballerina"><span style="color:var(--gold)">♫</span></span></button>
+  </div>
+  <footer>made with lace &amp; love · cyber</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
