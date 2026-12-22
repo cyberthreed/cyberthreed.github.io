@@ -67,10 +67,22 @@ function render(d) {
   $('#pearls').innerHTML = d.icons.map(i => `<a class="pearl" ${target(i.link)} aria-label="${esc(i.name)}"><i class="ti ${icon(i.icon)}" aria-hidden="true"></i><span class="tip">${esc(i.name)}</span></a>`).join('')
 
   $('#drawers').innerHTML = d.drawers.map((dr, n) => `<div class="drawer"><button aria-expanded="false" aria-controls="dr${n}"><span class="pull" aria-hidden="true"></span>${esc(dr.name)}<span class="n">${dr.items.length}</span><i class="ti ti-chevron-down chev" aria-hidden="true"></i></button>
-    <div class="in" id="dr${n}"><div><ul>${dr.items.map(i => `<li data-name="${esc((i.name + ' ' + dr.name).toLowerCase())}"><a ${target(i.link)}><i class="ti ${icon(i.icon)}" aria-hidden="true"></i>${esc(i.name)}${noteTag(i.note)}</a></li>`).join('')}</ul></div></div></div>`).join('')
+    <div class="in" id="dr${n}"><div><ul>${groupItems(dr.items).map(g => g.kids ? `<li class="grp" data-name="${esc((g.name + ' ' + g.kids.map(k => k.name).join(' ') + ' ' + dr.name).toLowerCase())}"><details><summary><i class="ti ${icon(g.kids[0].icon)}" aria-hidden="true"></i>${esc(g.name)}<span class="cnt">${g.kids.length}</span><i class="ti ti-chevron-down gchev" aria-hidden="true"></i></summary><ul>${g.kids.map(k => `<li class="sub" data-name="${esc((k.full + ' ' + dr.name).toLowerCase())}"><a ${target(k.link)}>${esc(k.name)}${noteTag(k.note)}</a></li>`).join('')}</ul></details></li>` : `<li data-name="${esc((g.name + ' ' + dr.name).toLowerCase())}"><a ${target(g.link)}><i class="ti ${icon(g.icon)}" aria-hidden="true"></i>${esc(g.name)}${noteTag(g.note)}</a></li>`).join('')}</ul></div></div></div>`).join('')
 
   POPS = d.popups
   wireDrawers()
+}
+
+// "instagram · @a", "instagram · @b" → one instagram row that opens
+function groupItems(items) {
+  const by = {}; items.forEach(i => { const m = i.name.split(' · '); if (m.length > 1) (by[m[0]] = by[m[0]] || []).push(i) })
+  const out = [], done = {}
+  for (const i of items) {
+    const k = i.name.split(' · ')[0]
+    if (i.name.includes(' · ') && by[k].length > 1) { if (!done[k]) { done[k] = 1; out.push({ name: k, kids: by[k].map(x => ({ ...x, full: x.name, name: x.name.split(' · ').slice(1).join(' · ') })) }) } }
+    else out.push(i)
+  }
+  return out
 }
 
 /* ---------- sparkles ---------- */
@@ -107,10 +119,10 @@ $('#q').oninput = () => {
   const q = $('#q').value.trim().toLowerCase(); let any = false
   document.querySelectorAll('.drawer').forEach(d => {
     let hits = 0
-    d.querySelectorAll('li').forEach(li => { const ok = !q || li.dataset.name.includes(q); li.style.display = ok ? '' : 'none'; hits += ok })
+    d.querySelectorAll('li').forEach(li => { const ok = !q || li.dataset.name.includes(q); li.style.display = ok ? '' : 'none'; if (!li.classList.contains('grp')) hits += ok; else { const dt = li.querySelector('details'); if (q) dt.open = ok; else dt.open = false } })
     d.style.display = q && !hits ? 'none' : ''
     d.classList.toggle('open', !!q && hits > 0); d.firstElementChild.setAttribute('aria-expanded', String(!!q && hits > 0))
-    d.querySelector('.n').textContent = q ? hits : d.querySelectorAll('li').length
+    d.querySelector('.n').textContent = q ? hits : d.querySelectorAll('li:not(.grp)').length
     any = any || hits > 0
   })
   $('#none').style.display = q && !any ? 'block' : 'none'
@@ -140,8 +152,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       b.y += b.v; b.x += Math.sin(t / 1400 + b.s) * .3
       if (b.y > cv.height + 20) Object.assign(b, mk(false))
       cx.globalAlpha = .7
-      if (b.k === 'pearl') { const g = cx.createRadialGradient(b.x - b.r / 3, b.y - b.r / 3, .5, b.x, b.y, b.r); g.addColorStop(0, '#fff'); g.addColorStop(1, '#e9dfd3'); cx.fillStyle = g; cx.beginPath(); cx.arc(b.x, b.y, b.r, 0, 7); cx.fill() }
-      else { cx.fillStyle = b.k === 'heart' ? '#CFC6BC' : '#D6C6A2'; cx.font = (b.r * 4) + 'px serif'; cx.fillText(b.k === 'heart' ? '♡' : '✧', b.x, b.y) }
+      if (b.k === 'pearl') { const g = cx.createRadialGradient(b.x - b.r / 3, b.y - b.r / 3, .5, b.x, b.y, b.r); g.addColorStop(0, '#fff'); g.addColorStop(1, ['#ff2bd6','#22c8ff','#c6ff3d','#9b30ff'][Math.floor(b.r*7)%4]); cx.fillStyle = g; cx.beginPath(); cx.arc(b.x, b.y, b.r, 0, 7); cx.fill() }
+      else { cx.fillStyle = b.k === 'heart' ? '#ff2bd6' : '#c6ff3d'; cx.font = (b.r * 4) + 'px serif'; cx.fillText(b.k === 'heart' ? '♡' : '✧', b.x, b.y) }
     }
     requestAnimationFrame(tick)
   })(0)

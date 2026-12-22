@@ -12,22 +12,22 @@ how it works:
 
 [profile]
 name: cyber
-tagline: ♡ soft things, strange things, pretty things ♡
+tagline: ✦ videogame vixen · digital experiment · making the internet fun again ✦
 photo:
 // photo: put your picture in this folder as photo.jpg and write  photo: photo.jpg
-letter: dear you,\nthank you for stopping by my little corner. take a ribbon on your way out ♡\n— cy
+letter: dear you,\nthank you for stopping by my little corner. take a ribbon on your way out ♡\n— cyber
 
 
 [gold tiles]
 // title | tap-to line | link | note
 my portfolio | tap to see my 3D art, digital art, graphic design & dev work | # | coming soon
 cyberstudios wiki | tap to see everything i make, all in one place | https://cyberthreed.github.io/CyberStudios/
-github | tap to see my code & open-source projects | https://github.com/cyberthreed
+elsewhere | tap to see the little world i built: messenger, homepages & more | https://elsewhereos.online
 
 
 [find me here]
 // title | link | note      (link "popup: blog" opens the pop-up called blog)
-elsewhere | https://elsewhereos.online
+github | https://github.com/cyberthreed
 my shop / commissions | # | coming soon
 discord server | https://cyberspacelink.carrd.co
 newest blog post | popup: blog
