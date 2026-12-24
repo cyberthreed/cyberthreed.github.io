@@ -13,8 +13,8 @@ how it works:
 [profile]
 name: cyber
 tagline: ✦ videogame vixen · digital experiment · making the internet fun again ✦
-photo:
-// photo: put your picture in this folder as photo.jpg and write  photo: photo.jpg
+photo: me.mp4
+// photo: a picture (photo.jpg) or a looping video (me.mp4, with me.jpg next to it as the still)
 letter: dear you,\nthank you for stopping by my little corner. take a ribbon on your way out ♡\n— cyber
 
 

@@ -15,10 +15,11 @@ body::before { content:''; position:fixed; left:50%; top:30%; width:150vmax; hei
 .topbow, .ribbons, .lk .bow, .lk .scal, .lk::before, .lk .band2 { display:none !important; }
 
 /* portrait */
-.cameo { width:150px; height:150px; margin:4px auto 6px; rotate:-3deg; }
+.cameo { width:190px; height:190px; margin:4px auto 6px; rotate:-3deg; }
 .cameo .pearls { display:none; }
 .cameo .frame { border-radius:12px; border:4px solid var(--cr); background:var(--bk); padding:0; box-shadow:7px 7px 0 var(--cy), 14px 14px 0 var(--mg); }
-.cameo .photo, .cameo .photo img { border-radius:8px; }
+.cameo .photo, .cameo .photo img, .cameo .photo video { border-radius:8px; }
+.cameo .photo video { width:100%; height:100%; object-fit:cover; display:block; }
 .cameo .photo { background:repeating-linear-gradient(45deg,#24112e 0 8px,#1a0b22 8px 16px); color:var(--soft); font-style:normal; }
 h1 { font:400 58px/1 'Bagel Fat One', cursive; color:var(--mg); text-shadow:4px 4px 0 var(--pu); margin-top:18px; }
 .sub { font:700 11px 'Silkscreen', monospace; letter-spacing:1px; color:var(--lm); font-style:normal; text-transform:lowercase; }

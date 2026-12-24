@@ -56,7 +56,7 @@ function render(d) {
   const pr = d.profile
   if (pr.name) { $('#name').textContent = pr.name; document.title = pr.name + ' ♡' }
   $('#tagline').textContent = pr.tagline || ''
-  $('#photo').innerHTML = pr.photo ? `<img src="${esc(pr.photo)}" alt="${esc(pr.name || 'me')}">` : ''
+  $('#photo').innerHTML = /\.mp4$/i.test(pr.photo || '') ? `<video src="${esc(pr.photo)}" poster="${esc(pr.photo.replace(/\.mp4$/i, '.jpg'))}" muted loop playsinline ${matchMedia('(prefers-reduced-motion: reduce)').matches ? '' : 'autoplay'} aria-label="${esc(pr.name || 'me')}, in 3D"></video>` : pr.photo ? `<img src="${esc(pr.photo)}" alt="${esc(pr.name || 'me')}">` : ''
   $('#note').innerHTML = esc(pr.letter || '').replace(/\n/g, '<br>')
   if (!pr.letter) { $('#letter').hidden = true; $('#lhint').hidden = true }
 
