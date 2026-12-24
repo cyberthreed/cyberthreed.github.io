@@ -28,10 +28,10 @@ elsewhere | tap to see the little world i built: messenger, homepages & more | h
 [find me here]
 // title | link | note      (link "popup: blog" opens the pop-up called blog)
 my shop / commissions | https://cyberthreed.github.io/portfolio/#commissions
+support me | popup: support
 github | https://github.com/cyberthreed
 discord server | https://cyberspacelink.carrd.co
 newest blog post | popup: blog
-support me | popup: support
 
 
 [icons]
