@@ -82,6 +82,9 @@ body[data-btn] .lk::after { display:none; }
 .popcard h3 { font:400 30px 'Bagel Fat One', cursive; color:var(--mg); text-shadow:3px 3px 0 var(--pu); }
 .popcard p, .popcard .x, .popcard a small { color:var(--soft); font-style:normal; font-family:'Space Grotesk'; }
 .popcard a { background:var(--bk); color:var(--cr); border:2px solid var(--cr); font:700 15px 'Space Grotesk'; }
+/* a long name puts its little note underneath, so nothing leaves the box */
+.popcard a { display:grid; grid-template-columns:auto 1fr; gap:1px 10px; text-align:left; overflow-wrap:anywhere; } .popcard a i { grid-row:1 / span 2; align-self:center; } .popcard a small { grid-column:2; margin:0; font-size:12px; } .popcard a:not(:has(small)) i { grid-row:1; }
+@media (max-width:390px) { .popcard { padding-left:14px; padding-right:14px; } .popcard a { font-size:14px; padding:10px 11px; } }
 .popcard a:hover { background:var(--lm); color:var(--bk); }
 .popcard a i { color:var(--mg); }
 

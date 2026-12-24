@@ -74,7 +74,8 @@ commissions | shopping-bag | https://cyberthreed.github.io/portfolio/#commission
 [popup instagram]
 instagram | which one? ♡
 @total.brainrot | brand-instagram | https://www.instagram.com/total.brainrot/ | main personal
-@else.whereos | brand-instagram | https://www.instagram.com/else.whereos/ | elsewhere
+@everything.elsewhere | brand-instagram | https://www.instagram.com/everything.elsewhere/ | the whole elsewhere universe
+@else.whereos | brand-instagram | https://www.instagram.com/else.whereos/ | elsewhere os
 @cyberthreed | brand-instagram | https://www.instagram.com/cyberthreed/ | art & graphic design
 @cyber.studios.dev | brand-instagram | https://www.instagram.com/cyber.studios.dev/ | cyberstudios
 @encryptedflesh | brand-instagram | https://www.instagram.com/encryptedflesh/ | spam
@@ -94,6 +95,7 @@ inzoi canvas | palette | https://canvas.playinzoi.com/en-US/profile/acc-rZguyZBJ
 
 [drawer all my socials]
 instagram · @total.brainrot | brand-instagram | https://www.instagram.com/total.brainrot/
+instagram · @everything.elsewhere | brand-instagram | https://www.instagram.com/everything.elsewhere/
 instagram · @else.whereos | brand-instagram | https://www.instagram.com/else.whereos/
 instagram · @cyberthreed | brand-instagram | https://www.instagram.com/cyberthreed/
 instagram · @cyber.studios.dev | brand-instagram | https://www.instagram.com/cyber.studios.dev/
