@@ -132,7 +132,7 @@ It's just files, so any free static host works: GitHub Pages, Netlify or Cloudfl
 | 🧵 `index.html` | the page itself |
 | 🎨 `style.css` | lace, satin, pearls |
 | ✨ `app.js` | reads `links.txt` and makes the toys work |
-| 🎀 `bow.svg` | the little bow in the browser tab |
+| 🐈‍⬛ `byte.svg` | Byte, in the browser tab |
 
 ---
 
