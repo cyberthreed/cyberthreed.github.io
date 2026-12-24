@@ -27,11 +27,11 @@ elsewhere | tap to see the little world i built: messenger, homepages & more | h
 
 [find me here]
 // title | link | note      (link "popup: blog" opens the pop-up called blog)
-github | https://github.com/cyberthreed
 my shop / commissions | https://cyberthreed.github.io/portfolio/#commissions
+github | https://github.com/cyberthreed
 discord server | https://cyberspacelink.carrd.co
 newest blog post | popup: blog
-my wishlist | # | link needed
+support me | popup: support
 
 
 [icons]
@@ -56,6 +56,19 @@ which blog? | pick your flavor ♡
 tumblr | brand-tumblr | https://cyberthreed.tumblr.com | everything blog
 dev community | code | https://dev.to/cyberthreed | tech blog
 medium | brand-medium | https://medium.com/@cyberthreed | tech blog
+
+
+[popup support]
+support me | thank you, ily ♡
+patreon | brand-patreon | https://www.patreon.com/cyberthreed | monthly
+ko-fi | coffee | https://ko-fi.com/cyberthreed | tip me
+commissions | shopping-bag | https://cyberthreed.github.io/portfolio/#commissions | hire me
+// when you have these links, take the // off and paste them in where the # is
+// gumroad | shopping-cart | #
+// cash app | currency-dollar | #
+// venmo | brand-venmo | #
+// revolut | credit-card | #
+// my wishlist | gift | #
 
 
 [popup instagram]
