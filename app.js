@@ -70,7 +70,7 @@ function render(d) {
     <div class="in" id="dr${n}"><div><ul>${groupItems(dr.items).map(g => g.kids ? `<li class="grp" data-name="${esc((g.name + ' ' + g.kids.map(k => k.name).join(' ') + ' ' + dr.name).toLowerCase())}"><details><summary><i class="ti ${icon(g.kids[0].icon)}" aria-hidden="true"></i>${esc(g.name)}<span class="cnt">${g.kids.length}</span><i class="ti ti-chevron-down gchev" aria-hidden="true"></i></summary><ul>${g.kids.map(k => `<li class="sub" data-name="${esc((k.full + ' ' + dr.name).toLowerCase())}"><a ${target(k.link)}>${esc(k.name)}${noteTag(k.note)}</a></li>`).join('')}</ul></details></li>` : `<li data-name="${esc((g.name + ' ' + dr.name).toLowerCase())}"><a ${target(g.link)}><i class="ti ${icon(g.icon)}" aria-hidden="true"></i>${esc(g.name)}${noteTag(g.note)}</a></li>`).join('')}</ul></div></div></div>`).join('')
 
   POPS = d.popups
-  wireDrawers()
+  wireDrawers(); openFromLink()
 }
 
 // "instagram · @a", "instagram · @b" → one instagram row that opens
@@ -115,6 +115,20 @@ function wireDrawers() {
     if (!was) pop(e.clientX, e.clientY, ['✧', '⋆'])
   })
 }
+// a link ending in #all-my-socials (any drawer's name with dashes) opens that drawer
+function openFromLink() {
+  const want = location.hash.slice(1).toLowerCase(); if (!want) return
+  const all = [...document.querySelectorAll('.drawer')]
+  const d = all.find(x => x.firstElementChild.childNodes[1].textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-') === want); if (!d) return
+  all.forEach(x => { x.classList.toggle('open', x === d); x.firstElementChild.setAttribute('aria-expanded', String(x === d)) })
+  // scroll again once the drawer, fonts and page have settled, unless they already started scrolling themselves
+  d.id = want; d.style.scrollMarginTop = '16px'; let mine = false
+  const stop = () => { mine = true }; ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(n => addEventListener(n, stop, { once: true, passive: true }))
+  const go = () => { if (!mine) d.scrollIntoView({ block: 'start', behavior: 'instant' }) }
+  go(); [450, 1000].forEach(t => setTimeout(go, t)); document.fonts?.ready.then(go)
+  if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(go, 100), { once: true })
+}
+addEventListener('hashchange', openFromLink)
 $('#q').oninput = () => {
   const q = $('#q').value.trim().toLowerCase(); let any = false
   document.querySelectorAll('.drawer').forEach(d => {

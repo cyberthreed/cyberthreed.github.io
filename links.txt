@@ -20,7 +20,7 @@ letter: dear you,\nthank you for stopping by my little corner. take a ribbon on 
 
 [gold tiles]
 // title | tap-to line | link | note
-my portfolio | tap to see my 3D art, digital art, graphic design & dev work | # | coming soon
+my portfolio | tap to see my 3D art, digital art, graphic design & dev work | https://cyberthreed.github.io/portfolio/
 cyberstudios wiki | tap to see everything i make, all in one place | https://cyberthreed.github.io/CyberStudios/
 elsewhere | tap to see the little world i built: messenger, homepages & more | https://elsewhereos.online
 
@@ -28,7 +28,7 @@ elsewhere | tap to see the little world i built: messenger, homepages & more | h
 [find me here]
 // title | link | note      (link "popup: blog" opens the pop-up called blog)
 github | https://github.com/cyberthreed
-my shop / commissions | # | coming soon
+my shop / commissions | https://cyberthreed.github.io/portfolio/#commissions
 discord server | https://cyberspacelink.carrd.co
 newest blog post | popup: blog
 my wishlist | # | link needed
@@ -96,7 +96,7 @@ youtube | brand-youtube | https://www.youtube.com/cyberthreed
 [drawer support me]
 patreon | brand-patreon | https://www.patreon.com/cyberthreed
 ko-fi | coffee | https://ko-fi.com/cyberthreed
-my shop / commissions | shopping-bag | # | coming soon
+my shop / commissions | shopping-bag | https://cyberthreed.github.io/portfolio/#commissions
 gumroad | shopping-cart | # | link needed
 cash app | currency-dollar | # | link needed
 venmo | brand-venmo | # | link needed
